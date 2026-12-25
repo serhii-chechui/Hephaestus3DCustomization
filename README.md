@@ -322,7 +322,5 @@ The package ships EditMode tests. To run them in a project, add the package to
 
 Copyright (C) 2026-2026 Serhii Chechui (WTFGames).
 
-Hephaestus 3D Customization is free software: you can redistribute it and/or modify it
-under the terms of the GNU General Public License as published by the Free Software
-Foundation, either version 3 of the License, or (at your option) any later version
-(`GPL-3.0-or-later`). See [LICENSE.md](LICENSE.md) for the full text.
+Hephaestus 3D Customization is licensed under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/)
+(`MPL-2.0`). See [LICENSE.md](LICENSE.md) for the full text.
